@@ -1,22 +1,41 @@
-Project Name: Retenza: Student Dropout Risk Prediction
 
-Team: Parangita Baruah Kumar & Sumit Sharma
+<div align="center">
 
-Overview
-Retenza is an end-to-end data science solution designed to tackle one of the most significant challenges in education: student attrition. By leveraging predictive modeling, the platform analyzes historical student data to forecast the likelihood of a student dropping out.
+# 🎓 Retenza: Student Dropout Risk Prediction
+### **Predictive Analytics for Academic Success**
 
-The goal of Retenza is to transform raw institutional data into actionable insights, allowing educators to provide support to the students who need it most before they leave the academic system.
+---
 
-Core Objectives
-Early Detection: Identify high-risk students early in the semester using weighted academic performance indicators.
+**Retenza** is an AI-driven platform designed to identify students at risk of dropping out by analyzing academic, behavioral, and socio-economic data.
 
-Feature Analysis: Determine which factors (e.g., attendance, socio-economic status, or previous grades) contribute most to student turnover.
+</div>
 
-Visual Reporting: Provide a clean, intuitive dashboard for administrators to monitor the overall "health" of the student body.
+## 📌 Project Overview
+**Retenza** (derived from "Retention") aims to help educational institutions take **proactive measures** rather than reactive ones. By utilizing **Machine Learning**, we transform historical student data into **actionable insights**, allowing for early intervention before a student decides to leave the academic system.
 
-Technical Highlights
-Data Pipeline: Includes robust data cleaning, handling missing values, and feature scaling to ensure model accuracy.
+## 🚀 Key Features
+*   **Predictive Risk Scoring:** Generates a **probability score** for every student based on trained patterns.
+*   **Feature Importance:** Identifies the **core factors** (like attendance or GPA) contributing to a student's risk level.
+*   **Interactive Dashboard:** A clean **web-based interface** for educators to monitor student performance trends.
+*   **Scalable Analysis:** Built to process **large datasets** efficiently for institutional-level reporting.
 
-Predictive Engine: Powered by [e.g., Random Forest / Logistic Regression] to provide probability scores rather than just binary classifications.
+## 🛠️ Tech Stack
+*   **Language:** **Python 3.x**
+*   **Data Science:** **Pandas**, **NumPy**, **Scikit-Learn**
+*   **Backend:** **Flask** / **FastAPI**
+*   **Frontend:** **HTML5**, **CSS3**, **JavaScript**
+*   **Version Control:** **Git** & **GitHub**
 
-Web Integration: A responsive interface where users can upload student records and receive instant risk assessments.
+## 📊 How It Works
+1.  **Data Ingestion:** Upload an anonymized dataset of student records.
+2.  **Preprocessing:** The system handles **missing values**, **encodes categorical data**, and scales features.
+3.  **Model Inference:** A trained **Classification Model** calculates the dropout probability.
+4.  **Results:** The dashboard displays **High, Medium, and Low risk** categories for easy review.
+
+---
+<div align="center">
+  
+**Developed by Parangita Baruah Kumar & Sumit Sharma**  
+*Building tools for a better educational future.*
+
+</div>
